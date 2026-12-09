@@ -11,8 +11,8 @@ let package = Package(
   targets: [
     .binaryTarget(
       name: "GimiiSDK",
-      url: "https://github.com/Gimii-solutions/gimii-ios-sdk/releases/download/1.1.0-beta6/GimiiSDK.xcframework.zip",
-      checksum: "0457a9d6a2afdbcdd4001182ae44593faf1a98177845b19902b5209bda7c0c37"
+      url: "https://github.com/Gimii-solutions/gimii-ios-sdk/releases/download/1.1.0-beta7/GimiiSDK.xcframework.zip",
+      checksum: "567ee3f490dc439cd8ee48d1a80df8ffe281658e481e36a75251f10213698f78"
     )
   ]
 )
